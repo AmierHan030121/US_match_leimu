@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.env
+*.xlsx
+!tests/fixtures/*.xlsx
+matched_us_categories.xlsx
+sample_output.xlsx
+

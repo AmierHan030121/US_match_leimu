@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-match-leimu"
+version = "0.1.0"
+description = "Match non-US category IDs to US category IDs using Volcengine Knowledge Base API."
+requires-python = ">=3.9"
+dependencies = [
+    "openpyxl>=3.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+us-match-leimu = "us_match_leimu.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
